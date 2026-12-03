@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PS: JavaScript Basics — Amina Shaidullaeva</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Problem Set: JavaScript Basics</h1>
+    <p>Week 5 · Web Programming 1 — variables, conditions, loops, functions, arrays and DOM form validation.</p>
+  </header>
+
+  <nav aria-label="Sections">
+    <a href="#beginner">7.1 Beginner (1–25)</a>
+    <a href="#arrays">7.2 Array problems (1–15)</a>
+    <a href="#form">Form validation</a>
+  </nav>
+
+  <main>
+    <section id="beginner">
+      <h2>7.1 Beginner level</h2>
+      <p>Source: <code>js/beginner.js</code>. The console output is mirrored below (also visible in DevTools → Console).</p>
+      <div class="output" id="beginner-output" aria-live="polite"></div>
+    </section>
+
+    <section id="arrays">
+      <h2>7.2 Array problems <span class="badge" id="array-score"></span></h2>
+      <p>Source: <code>js/arrays.js</code>. Every function is checked against the examples from the task.</p>
+      <div class="output" id="arrays-output" aria-live="polite"></div>
+    </section>
+
+    <section id="form">
+      <h2>Dynamic form validation</h2>
+      <p class="hint">Real-time feedback, aria-live error messages, submit is disabled until every field is valid.</p>
+
+      <form id="signup" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error">
+          <span class="error" id="name-error" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" autocomplete="username" aria-describedby="username-hint username-error">
+          <span class="hint" id="username-hint">3–15 characters: letters, digits, underscore.</span>
+          <span class="error" id="username-error" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+          <span class="error" id="email-error" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" autocomplete="new-password" aria-describedby="password-error">
+          <span class="error" id="password-error" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="confirm">Confirm password</label>
+          <input type="password" id="confirm" name="confirm" autocomplete="new-password" aria-describedby="confirm-error">
+          <span class="error" id="confirm-error" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="age">Age</label>
+          <input type="number" id="age" name="age" min="16" max="100" aria-describedby="age-error">
+          <span class="error" id="age-error" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <div class="check">
+            <input type="checkbox" id="tos" name="tos" aria-describedby="tos-error">
+            <label for="tos">I accept the terms of service</label>
+          </div>
+          <span class="error" id="tos-error" aria-live="polite"></span>
+        </div>
+
+        <div class="actions">
+          <button type="submit" disabled>Sign up</button>
+          <button type="reset">Reset</button>
+        </div>
+        <p id="form-status" role="status"></p>
+      </form>
+      <pre class="output" id="json-preview" aria-label="Submitted data preview"></pre>
+    </section>
+  </main>
+
+  <footer>Amina Shaidullaeva · Web Programming 1 · 2026</footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
